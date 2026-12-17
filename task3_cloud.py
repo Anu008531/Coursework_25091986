@@ -25,7 +25,7 @@ from mininet.log import setLogLevel, info
 
 # ---------------------------------------------------------------------------
 # >>> CHANGE THIS to the URL render.com gives you <<<
-SITE_URL = "https://YOUR-SITE-NAME.onrender.com"
+SITE_URL = "https://coursework-25091986.onrender.com"
 # ---------------------------------------------------------------------------
 
 SUBNET = "10.0.0.0/24"
